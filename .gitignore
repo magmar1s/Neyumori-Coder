@@ -1,0 +1,11 @@
+# Local data and credentials
+.env
+.env.*
+.keys/
+*.pem
+*.key
+chat.json
+workspace/
+.venv/
+**/node_modules/
+**/target/
